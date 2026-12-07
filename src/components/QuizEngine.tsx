@@ -111,7 +111,6 @@ export function QuizEngine({
     return chapterId ? getQuestionsByChapter(chapterId) : ALL_QUESTIONS;
   }, [chapterId, isMockExam, mockChapters, mockPoolIds]);
 
-  // Jump directly to a searched question if provided
   useEffect(() => {
     if (!initialFocusQuestionId) return;
     setFilter("all");
