@@ -222,7 +222,6 @@ export function QuizEngine({
   };
 
   const submitExam = () => {
-    // Evaluate any unsubmitted fill-in-the-blank drafts automatically on submit
     const updated: Record<string, UserAnswer> = { ...examAnswers };
     for (const q of baseQuestions) {
       if (q.type === "fill" && !updated[q.id] && draftFill[q.id]?.trim()) {
