@@ -9,7 +9,6 @@ An interactive study guide and 240-question exam preparation platform built from
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 
 > **Live Website:** [https://netadmin-iota.vercel.app/](https://netadmin-iota.vercel.app/)  
-> Share the link with classmates to read chapter-by-chapter notes and practice all 240 questions online from any phone or laptop.
 
 ---
 
