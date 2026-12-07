@@ -270,7 +270,6 @@ export function QuizEngine({
     return { total, answered, correct };
   }, [baseQuestions, progress.answers]);
 
-  // Render Mock Exam Setup Lobby if mock exam not started
   if (isMockExam && !examStarted) {
     const availableCount = ALL_QUESTIONS.filter((q) =>
       mockChapters.includes(q.chapterId),
