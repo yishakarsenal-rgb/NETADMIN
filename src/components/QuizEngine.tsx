@@ -83,7 +83,6 @@ export function QuizEngine({
   const [examSecondsLeft, setExamSecondsLeft] = useState(45 * 60);
   const [examTimerEnabled, setExamTimerEnabled] = useState(true);
 
-  // Mock exam configuration
   const [mockChapters, setMockChapters] = useState<ChapterId[]>([1, 2, 3]);
   const [mockCount, setMockCount] = useState<number>(60);
   const [mockPoolIds, setMockPoolIds] = useState<string[] | null>(null);
