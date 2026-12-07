@@ -98,7 +98,6 @@ export function QuizEngine({
     setMockPoolIds(null);
   }, [chapterId, isMockExam]);
 
-  // Base questions for the current view
   const baseQuestions = useMemo(() => {
     if (isMockExam) {
       if (mockPoolIds) {
