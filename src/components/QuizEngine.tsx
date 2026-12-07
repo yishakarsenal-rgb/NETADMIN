@@ -87,7 +87,6 @@ export function QuizEngine({
   const [mockCount, setMockCount] = useState<number>(60);
   const [mockPoolIds, setMockPoolIds] = useState<string[] | null>(null);
 
-  // Reset local view state when switching chapters or modes
   useEffect(() => {
     setFilter("all");
     setMode(isMockExam ? "exam" : "study");
