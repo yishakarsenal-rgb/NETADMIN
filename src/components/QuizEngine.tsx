@@ -479,7 +479,6 @@ export function QuizEngine({
           {q.prompt}
         </h3>
 
-        {/* TRUE / FALSE INPUT */}
         {q.type === "tf" && (
           <div className="mt-4 grid grid-cols-2 gap-3">
             {[true, false].map((val) => {
