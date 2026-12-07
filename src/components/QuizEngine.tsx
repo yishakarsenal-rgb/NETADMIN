@@ -415,7 +415,6 @@ export function QuizEngine({
     );
   }
 
-  // Render a single question card
   const renderQuestionCard = (q: QuizQuestion, displayNumber: number) => {
     const answer = activeAnswers[q.id];
     const showFeedback = mode === "study" ? Boolean(answer) : examSubmitted;
