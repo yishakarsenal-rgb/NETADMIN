@@ -121,7 +121,6 @@ export function QuizEngine({
     if (idx >= 0) setFocusIdx(idx);
   }, [initialFocusQuestionId, baseQuestions]);
 
-  // Countdown timer in Exam Mode
   useEffect(() => {
     if (mode !== "exam" || !examStarted || examSubmitted || !examTimerEnabled)
       return;
