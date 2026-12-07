@@ -587,7 +587,6 @@ export function QuizEngine({
           </div>
         )}
 
-        {/* FILL IN THE BLANK INPUT */}
         {q.type === "fill" && (
           <FillBlankControl
             question={q}
