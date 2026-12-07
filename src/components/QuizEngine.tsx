@@ -689,7 +689,6 @@ export function QuizEngine({
           </div>
 
           <div className="flex flex-wrap items-center gap-2">
-            {/* Study vs Exam Mode Switcher (for Chapter Quiz) */}
             {!isMockExam && (
               <div className="flex rounded-xl bg-slate-100 p-1 dark:bg-slate-800">
                 <button
