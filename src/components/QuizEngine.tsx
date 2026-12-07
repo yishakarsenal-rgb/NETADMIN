@@ -235,8 +235,7 @@ export function QuizEngine({
     }
     setExamAnswers(updated);
     setExamSubmitted(true);
-    // Also persist graded answers into overall progress? Keep exam separate or optionally save:
-    // Let's save exam answers to progress so Overview reflects completed practice too!
+
     Object.entries(updated).forEach(([qId, ans]) => onRecordAnswer(qId, ans));
   };
 
