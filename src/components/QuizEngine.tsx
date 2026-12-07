@@ -531,7 +531,6 @@ export function QuizEngine({
           </div>
         )}
 
-        {/* MULTIPLE CHOICE INPUT */}
         {q.type === "mcq" && (
           <div className="mt-4 space-y-2.5">
             {q.options.map((opt, idx) => {
