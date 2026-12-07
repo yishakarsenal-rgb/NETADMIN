@@ -626,7 +626,6 @@ export function QuizEngine({
           />
         )}
 
-        {/* Explanation Banner */}
         {showFeedback && (
           <div
             className={`mt-4 rounded-xl border p-3.5 text-xs leading-relaxed ${
