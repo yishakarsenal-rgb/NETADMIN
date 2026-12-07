@@ -239,7 +239,6 @@ export function QuizEngine({
     Object.entries(updated).forEach(([qId, ans]) => onRecordAnswer(qId, ans));
   };
 
-  // Exam summary metrics
   const examStats = useMemo(() => {
     const total = baseQuestions.length;
     const answered = baseQuestions.filter((q) => examAnswers[q.id]).length;
