@@ -723,7 +723,6 @@ export function QuizEngine({
               </div>
             )}
 
-            {/* Timer Pill in Exam Mode */}
             {mode === "exam" && examStarted && (
               <div
                 className={`inline-flex items-center gap-1.5 rounded-xl border px-3 py-1.5 font-mono text-xs font-bold ${
