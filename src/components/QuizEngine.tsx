@@ -794,7 +794,6 @@ export function QuizEngine({
           </div>
         </div>
 
-        {/* Category Filter Tabs */}
         <div className="mt-4 flex flex-wrap items-center gap-1.5 border-t border-slate-100 pt-4 dark:border-slate-800">
           {(
             [
