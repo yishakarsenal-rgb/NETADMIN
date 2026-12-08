@@ -172,7 +172,8 @@ export function App() {
       <footer className="no-print border-t border-slate-200 bg-white py-6 text-center text-xs text-slate-500 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-400">
         <div className="mx-auto max-w-7xl px-4">
           System &amp; Network Administration Midterm Prep • Chapters 1–3 Notes
-          &amp; 240 Practice Questions (30 T/F, 40 MCQ, 10 Fill per chapter)
+          &amp; 240 Practice Questions (30 T/F, 40 MCQ, 10 Fill per
+          chapter).Made by Yishak. All rights reserved. &copy; 2026.
         </div>
       </footer>
 
