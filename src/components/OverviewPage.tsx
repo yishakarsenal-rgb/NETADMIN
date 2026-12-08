@@ -119,7 +119,6 @@ export function OverviewPage({
             </div>
           </div>
 
-          {/* Live Readiness Stats */}
           <div className="grid grid-cols-2 gap-3 sm:grid-cols-4 lg:w-88 lg:grid-cols-2">
             <div className="rounded-2xl border border-white/10 bg-white/5 p-4 backdrop-blur-xs">
               <div className="text-xs font-medium text-slate-300">
