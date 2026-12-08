@@ -736,7 +736,6 @@ export function QuizEngine({
               </div>
             )}
 
-            {/* Layout Toggle */}
             <div className="flex rounded-xl border border-slate-200 bg-white p-0.5 dark:border-slate-700 dark:bg-slate-800">
               <button
                 type="button"
