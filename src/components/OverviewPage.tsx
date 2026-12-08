@@ -251,7 +251,6 @@ export function OverviewPage({
                     {ch.overview}
                   </p>
 
-                  {/* Question Distribution Pills */}
                   <div className="grid grid-cols-3 gap-2 rounded-xl bg-slate-50 p-3 text-center dark:bg-slate-950/70">
                     <div>
                       <div className="text-[11px] font-semibold text-slate-500 dark:text-slate-400">
