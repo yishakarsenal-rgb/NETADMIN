@@ -332,8 +332,6 @@ export const CHAPTER_1_QUESTIONS: QuizQuestion[] = [
     slideRef: "Slide 13",
   },
 
-  // ==========================================
-
   {
     id: "ch1-mcq-01",
     chapterId: 1,
