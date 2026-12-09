@@ -333,7 +333,6 @@ export const CHAPTER_1_QUESTIONS: QuizQuestion[] = [
   },
 
   // ==========================================
-  // MULTIPLE CHOICE (40 Questions)
 
   {
     id: "ch1-mcq-01",
