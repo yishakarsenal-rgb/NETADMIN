@@ -2,7 +2,6 @@ import type { QuizQuestion } from "../types";
 
 export const CHAPTER_1_QUESTIONS: QuizQuestion[] = [
   // ==========================================
-  // TRUE / FALSE (30 Questions)
 
   {
     id: "ch1-tf-01",
