@@ -47,9 +47,7 @@ export function loadTheme(): "light" | "dark" {
 export function saveTheme(theme: "light" | "dark"): void {
   try {
     localStorage.setItem(THEME_KEY, theme);
-  } catch {
-    // Ignore
-  }
+  } catch {}
 }
 
 export function normalizeText(input: string): string {
