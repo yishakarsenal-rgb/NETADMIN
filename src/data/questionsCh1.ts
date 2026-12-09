@@ -1003,8 +1003,7 @@ export const CHAPTER_1_QUESTIONS: QuizQuestion[] = [
   },
 
   // ==========================================
-  // FILL IN THE BLANK (10 Questions)
-  // ==========================================
+
   {
     id: "ch1-fill-01",
     chapterId: 1,
