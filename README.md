@@ -102,4 +102,4 @@ npm run build
 
 ## Deployment
 
-This repository is deployed on Vercel at **[https://netadmin-iota.vercel.app/](https://netadmin-iota.vercel.app/)**. Pushing new commits to the `main`.
+This repository is deployed on Vercel at **[https://netadmin-iota.vercel.app/](https://netadmin-iota.vercel.app/)**.
