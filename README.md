@@ -74,7 +74,7 @@ netadmin/
 │   │   ├── questionsCh2.ts   # 80 questions (30 T/F, 40 MCQ, 10 Fill)
 │   │   └── questionsCh3.ts   # 80 questions (30 T/F, 40 MCQ, 10 Fill)
 │   ├── utils/
-│   │   └── storage.ts        # localStorage persistence & answer matching
+│   │   └── storage.ts        
 │   ├── App.tsx
 │   ├── index.css
 │   ├── main.tsx
